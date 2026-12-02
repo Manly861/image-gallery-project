@@ -4,6 +4,68 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Oregon's Landscape Pictures Gallery</title>
+    <style>
+        body {
+            font-family: 'Bitter', serif;
+            margin: 0;
+            padding: 0;
+            background-color: #3f77bf;
+            align-items: center;
+            
+        }
+        header {
+            font-family: 'Sancreek', cursive;
+            background-color: #52591E;
+            color: #D9B88F;
+            padding: 1em 0;
+            text-align: center;
+        }
+        main {
+            padding: 20px;
+        }
+        p{
+            text-align: center;
+        }
+        a{
+            color: #3f77bf;
+            font-weight: bold;
+        }
+        figure {
+            display: inline-block;
+            margin: 10px;
+            text-align: center;
+            background-color: #7ebcf2;
+            border-radius: 5px;
+        }
+        img {
+            border: 5px solid #000000;
+            margin: 25px;
+            margin-bottom: 0px;
+            border-radius: 8px;
+            transition: transform 0.2s; /* Animation */
+        }
+        img:hover {
+            transform: scale(1.05); /* Zoom effect on hover */
+        }
+        figcaption {
+            margin-top: 5px;
+            font-size: 0.9em;
+            margin: 10px;
+            margin-bottom: 20px;
+        }
+
+        footer {
+            background-color: #23260d;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            width: 100%;
+            bottom: 0;
+        }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,100..900;1,100..900&family=Sancreek&display=swap" rel="stylesheet">
 </head>
 <body>
     <header>
@@ -13,16 +75,17 @@
         <p>Welcome to our gallery of Oregon's most stunning landscapes!</p>
         <figure>
             <a href="images/full-sized-crater-lake.png" target="_blank">
-                <img src="images/thumbnail-crater-lake.png" alt="Crater Lake" width="300">
+                <img src="images/thumbnail-crater-lake.png" alt="Crater Lake" >
             </a>
             <figcaption>
                 The Image is from <cite><a href="https://www.discovernorthamerica.co.uk/the-seven-wonders-of-oregon/" target="_blank">Discover North America</a></cite>
+                <p>Hello, this is a description of the image.</p>
             </figcaption>
         </figure>
 
         <figure>
             <a href="images/full-sized-painted-hills.png" target="_blank">
-                <img src="images/thumbnail-painted-hills.png" alt="Painted Hills: A Geological Wonder" width="300">
+                <img src="images/thumbnail-painted-hills.png" alt="Painted Hills: A Geological Wonder" >
             </a>
             <figcaption>
                 The Image is from <cite><a href="https://www.discovernorthamerica.co.uk/the-seven-wonders-of-oregon/" target="_blank">Discover North America</a></cite>
@@ -31,7 +94,7 @@
 
         <figure>
             <a href="images/full-sized-mount-hood.png" target="_blank">
-                <img src="images/thumbnail-mount-hood.png" alt="Mt. Hood" width="300">
+                <img src="images/thumbnail-mount-hood.png" alt="Mt. Hood" >
             </a>
             <figcaption>
                 The Image is from <cite><a href="https://www.discovernorthamerica.co.uk/the-seven-wonders-of-oregon/" target="_blank">Discover North America</a></cite>
@@ -40,16 +103,16 @@
 
         <figure>
             <a href="images/full-sized-multnomah-falls.png" target="_blank">
-                <img src="images/thumbnail-multnomah-falls.png" alt="Multnomah Falls" width="300">
+                <img src="images/thumbnail-multnomah-falls.png" alt="Multnomah Falls" >
             </a>
             <figcaption>
-                The Image is by <cite><a href="https://www.flickr.com/photos/jayhuangphotos/30241540224" target="_blank">Jay Huang</a></cite>
+                The Image is by <cite><a href="https://www.flickr.com/photos/michaelmattiphotography/10612502255" target="_blank">Michael Matti</a></cite>
             </figcaption>
         </figure>
 
         <figure>
             <a href="images/full-sized-silver-falls-state-park.png" target="_blank">
-                <img src="images/thumbnail-silver-falls-state-park.png" alt="Silver Falls" width="300">
+                <img src="images/thumbnail-silver-falls-state-park.png" alt="Silver Falls" >
             </a>
             <figcaption>
                 The Image is by <cite><a href="https://www.flickr.com/photos/dberry/4983736938" target="_blank">David Berry</a></cite>
@@ -58,7 +121,7 @@
 
         <figure>
             <a href="images/full-sized-rouge-river.png" target="_blank">
-                <img src="images/thumbnail-rouge-river.png" alt="Rouge River" width="300">
+                <img src="images/thumbnail-rouge-river.png" alt="Rouge River" >
             </a>
             <figcaption>
                 The Image is from <cite><a href="https://www.oregonlive.com/travel/2015/07/25_of_oregons_dynamite_landsca.html" target="_blank">Oregon Live</a></cite>
@@ -67,7 +130,7 @@
 
         <figure>
             <a href="images/full-sized-oregon-dunes.png" target="_blank">
-                <img src="images/thumbnail-oregon-dunes.png" alt="Oregon Dunes" width="300">
+                <img src="images/thumbnail-oregon-dunes.png" alt="Oregon Dunes" >
             </a>
             <figcaption>
                 The Image is from <cite><a href="https://www.oregonlive.com/travel/2015/07/25_of_oregons_dynamite_landsca.html" target="_blank">Oregon Live</a></cite>
@@ -76,7 +139,7 @@
 
         <figure>
             <a href="images/full-sized-cascade-siskiyou.png" target="_blank">
-                <img src="images/thumbnail-cascade-siskiyou.png" alt="Cascade-Siskiyou National Monument" width="300">
+                <img src="images/thumbnail-cascade-siskiyou.png" alt="Cascade-Siskiyou National Monument" >
             </a>
             <figcaption>
                 The Image is from <cite><a href="http://explorersue.com/beautiful-places-in-oregon/" target="_blank">Explorer Sue</a></cite>
@@ -85,7 +148,7 @@
 
         <figure>
             <a href="images/full-sized-smith-rock.png" target="_blank">
-                <img src="images/thumbnail-smith-rock.png" alt="Smith Rock" width="300">
+                <img src="images/thumbnail-smith-rock.png" alt="Smith Rock" >
             </a>
             <figcaption>
                 The Image is from <cite><a href="http://explorersue.com/beautiful-places-in-oregon/" target="_blank">Explorer Sue</a></cite>
@@ -94,7 +157,7 @@
         
         <figure>
             <a href="images/full-sized-lighthouse.png" target="_blank">
-                <img src="images/thumbnail-lighthouse.png" alt="Heceta Head Lighthouse near Cape Perpetua" width="300">
+                <img src="images/thumbnail-lighthouse.png" alt="Heceta Head Lighthouse near Cape Perpetua" >
             </a>
             <figcaption>
                 The Image is from <cite><a href="https://westcoastwayfarers.com/best-places-to-visit-in-oregon/" target="_blank">West Coast Wayfarers</a></cite>
@@ -103,10 +166,19 @@
 
         <figure>
             <a href="images/full-sized-astoria.png" target="_blank">
-                <img src="images/thumbnail-astoria.png" alt="Astoria" width="300">
+                <img src="images/thumbnail-astoria.png" alt="Astoria" >
             </a>
             <figcaption>
                 The Image is from <cite><a href="https://westcoastwayfarers.com/best-places-to-visit-in-oregon/" target="_blank">West Coast Wayfarers</a></cite>
+            </figcaption>
+        </figure>
+
+        <figure>
+            <a href="images/full-sized-downtown-portland.png" target="_blank">
+                <img src="images/thumbnail-downtown-portland.png" alt="Downtown Portland" >
+            </a>
+            <figcaption>
+                The Image is from <cite><a href="https://garystockbridge617.getarchive.net/amp/media/aerial-view-of-downtown-portland-oregon-73cef8 " target="_blank">GetArchive</a></cite>
             </figcaption>
         </figure>
     </main>
